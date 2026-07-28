@@ -1,0 +1,150 @@
+
+-- An analysis of the GA4 obfuscated ecommerce sample dataset, using BigQuery SQL.
+-- Source: bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*
+--
+--   /sql
+--   00_schema.sql          -- table definitions
+--   01_staging.sql         -- the transformations
+--   02_funnel.sql          -- funnel analysis, optional promo filter
+--   03_aov.sql             -- AOV by device, country, date, hour, promo
+--   04_promo.sql           -- promo engagement and conversion analysis
+--
+-- Lineage:
+--
+--   bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*   (source)
+--        |
+--        +--> eCommerce.flattened_events      (1 row per event)
+--        |         |
+--        |         +--> eCommerce.session_rollup   (1 row per session)
+--        |         +--> eCommerce.user_rollup      (1 row per user)
+--        |
+--        +--> eCommerce.item_events           (1 row per item per event)
+-- -----------------------------------------------------------------------------
+-- GA4 export, wildcard over daily tables (events_YYYYMMDD). Nested/repeated:
+--   event_date        STRING    'YYYYMMDD', needs PARSE_DATE
+--   event_timestamp   INT64     microseconds since epoch
+--   event_name        STRING
+--   user_pseudo_id    STRING
+--   event_params      ARRAY<STRUCT<key STRING, value STRUCT<...>>>
+--                               keys used: ga_session_id, ga_session_number,
+--                               page_location, source, medium
+--   items             ARRAY<STRUCT<...>>   product rows, unnested by item_events
+--   ecommerce         STRUCT    purchase_revenue_in_usd, transaction_id
+--   device            STRUCT    category
+--   geo               STRUCT    country, city
+-- Read-only public dataset; queries are billed on bytes scanned, so prefer the
+-- views below over hitting events_* directly.
+
+
+-- -----------------------------------------------------------------------------
+-- VIEW: eCommerce.flattened_events
+-- Grain: one row per event
+-- -----------------------------------------------------------------------------
+--   event_date            DATE      parsed from source event_date
+--   hour_of_day           INT64     0-23, from event_timestamp (UTC)
+--   event_name            STRING    page_view, view_item, add_to_cart,
+--                                   begin_checkout, add_payment_info,
+--                                   purchase, view_promotion, select_promotion, ...
+--   user_pseudo_id        STRING    device-level user id
+--   session_id            INT64     ga_session_id; unique per user, not globally
+--   user_session_number   INT64     ga_session_number; 1 = first ever session
+--   page_location         STRING
+--   source                STRING    traffic source
+--   medium                STRING    traffic medium
+--   purchase_revenue      FLOAT64   populated on purchase events only, else NULL
+--   transaction_id        STRING    populated on purchase events only, else NULL
+--   device_type           STRING    desktop / mobile / tablet
+--   country               STRING
+--   city                  STRING
+--
+-- Note: session_id is only unique within a user_pseudo_id -- always key on
+-- CONCAT(user_pseudo_id, '-', session_id), as session_rollup does.
+
+
+-- -----------------------------------------------------------------------------
+-- VIEW: eCommerce.session_rollup
+-- Grain: one row per session (session_key)
+-- Source: flattened_events
+-- -----------------------------------------------------------------------------
+--   session_key               STRING   user_pseudo_id || '-' || session_id  (PK)
+--   session_date              DATE     first event date in the session
+--   hour                      INT64    first event hour in the session
+--   device_type               STRING
+--   country                   STRING
+--
+--   -- event flags: 1 if the event fired at least once in the session
+--   did_page_view             INT64
+--   did_user_engagement       INT64
+--   did_scroll                INT64
+--   did_view                  INT64    view_item
+--   did_session_start         INT64
+--   did_view_promotion        INT64    promo impression
+--   did_add_to_cart           INT64
+--   did_checkout              INT64    begin_checkout
+--   did_select_item           INT64
+--   did_view_search_results   INT64
+--   did_add_shipping_info     INT64
+--   did_add_payment_info      INT64
+--   did_select_promotion      INT64    promo click
+--   did_purchase              INT64
+--   did_click                 INT64
+--   did_view_item_list        INT64
+--
+--   user_session_number       INT64    session index for that user (1 = first)
+--   event_count               INT64    events in the session
+--   orders                    INT64    distinct transaction_id
+--   revenue                   FLOAT64  NULL when the session had no purchase
+--
+-- Promo engagement is derived from the two promo flags, ordered:
+--   did_select_promotion = 1 -> 'clicked promo'
+--   did_view_promotion   = 1 -> 'saw, not clicked'
+--   otherwise               -> 'no promo'
+-- Used by: aov.sql, promo.sql
+
+
+-- -----------------------------------------------------------------------------
+-- VIEW: eCommerce.user_rollup
+-- Grain: one row per user (user_pseudo_id)
+-- Source: flattened_events
+-- -----------------------------------------------------------------------------
+--   user_pseudo_id       STRING    (PK)
+--   first_seen           DATE
+--   last_seen            DATE
+--   events               INT64     total events across all sessions
+--   sessions             INT64     distinct sessions
+--
+--   -- lifetime flags: 1 if the event ever fired for this user
+--   ever_view            INT64     view_item
+--   ever_view_promo      INT64     view_promotion
+--   ever_select_promo    INT64     select_promotion
+--   ever_cart            INT64     add_to_cart
+--   ever_checkout        INT64     begin_checkout
+--   ever_payment         INT64     add_payment_info
+--   ever_purchase        INT64     purchase
+--
+--   orders               INT64     distinct purchase transaction_id
+--   revenue              FLOAT64   lifetime revenue, NULL if never purchased
+--
+-- Used by: funnel.sql (funnel is measured at user level because the journey
+-- commonly spans multiple sessions; that query filters to events > 20).
+
+
+-- -----------------------------------------------------------------------------
+-- VIEW: eCommerce.item_events
+-- Grain: one row per item per event (source items array unnested)
+-- Source: events_* directly
+-- -----------------------------------------------------------------------------
+--   event_date       DATE
+--   event_name       STRING
+--   user_pseudo_id   STRING
+--   device_type      STRING
+--   country          STRING
+--   item_id          STRING
+--   item_name        STRING
+--   item_category    STRING
+--   quantity         INT64
+--   item_revenue     FLOAT64   item_revenue_in_usd; purchase events only
+--   item_price       FLOAT64   price_in_usd
+--
+-- Because events fan out per item, event counts here are NOT comparable to
+-- flattened_events -- don't COUNT(*) this view for event volume.

@@ -1,0 +1,11 @@
+step_order,saw_promo,stage,users
+1,1,view_item,25688
+1,0,view_item,4469
+2,1,add_to_cart,9433
+2,0,add_to_cart,1077
+3,1,begin_checkout,9330
+3,0,begin_checkout,341
+4,1,add_payment_info,5486
+4,0,add_payment_info,261
+5,1,purchase,4224
+5,0,purchase,194

@@ -1,0 +1,193 @@
+promo_engagement,user_session_number,sessions,purchasers,conv_rate
+clicked promo,1,6540,152,0.0232
+no promo,1,168148,155,0.0009
+"saw, not clicked",1,86550,1473,0.017
+clicked promo,2,882,51,0.0578
+no promo,2,32791,137,0.0042
+"saw, not clicked",2,12933,697,0.0539
+clicked promo,3,423,42,0.0993
+no promo,3,11151,78,0.007
+"saw, not clicked",3,6931,478,0.069
+clicked promo,4,239,15,0.0628
+no promo,4,6125,49,0.008
+"saw, not clicked",4,3974,357,0.0898
+clicked promo,5,124,15,0.121
+no promo,5,3847,54,0.014
+"saw, not clicked",5,2518,222,0.0882
+clicked promo,6,77,7,0.0909
+no promo,6,2520,28,0.0111
+"saw, not clicked",6,1783,183,0.1026
+clicked promo,7,54,6,0.1111
+no promo,7,1789,30,0.0168
+"saw, not clicked",7,1247,128,0.1026
+clicked promo,8,45,6,0.1333
+no promo,8,1284,24,0.0187
+"saw, not clicked",8,897,79,0.0881
+clicked promo,9,28,1,0.0357
+no promo,9,940,15,0.016
+"saw, not clicked",9,664,61,0.0919
+clicked promo,10,20,1,0.05
+no promo,10,690,11,0.0159
+"saw, not clicked",10,514,46,0.0895
+clicked promo,11,14,3,0.2143
+no promo,11,525,5,0.0095
+"saw, not clicked",11,352,45,0.1278
+clicked promo,12,12,2,0.1667
+no promo,12,351,8,0.0228
+"saw, not clicked",12,248,23,0.0927
+clicked promo,13,8,1,0.125
+no promo,13,228,5,0.0219
+"saw, not clicked",13,180,21,0.1167
+clicked promo,14,3,1,0.3333
+no promo,14,187,7,0.0374
+"saw, not clicked",14,171,25,0.1462
+clicked promo,15,2,0,0.0
+no promo,15,159,5,0.0314
+"saw, not clicked",15,127,15,0.1181
+clicked promo,16,2,0,0.0
+no promo,16,124,0,0.0
+"saw, not clicked",16,88,8,0.0909
+clicked promo,17,5,1,0.2
+no promo,17,83,0,0.0
+"saw, not clicked",17,89,7,0.0787
+clicked promo,18,3,0,0.0
+no promo,18,74,0,0.0
+"saw, not clicked",18,78,7,0.0897
+clicked promo,19,3,0,0.0
+no promo,19,88,3,0.0341
+"saw, not clicked",19,54,8,0.1481
+clicked promo,20,3,1,0.3333
+no promo,20,60,0,0.0
+"saw, not clicked",20,54,4,0.0741
+clicked promo,21,1,0,0.0
+no promo,21,48,2,0.0417
+"saw, not clicked",21,51,4,0.0784
+no promo,22,47,0,0.0
+"saw, not clicked",22,39,3,0.0769
+clicked promo,23,2,1,0.5
+no promo,23,44,1,0.0227
+"saw, not clicked",23,40,2,0.05
+clicked promo,24,2,0,0.0
+no promo,24,32,0,0.0
+"saw, not clicked",24,37,2,0.0541
+no promo,25,28,0,0.0
+"saw, not clicked",25,23,3,0.1304
+clicked promo,26,1,0,0.0
+no promo,26,21,1,0.0476
+"saw, not clicked",26,25,3,0.12
+no promo,27,24,0,0.0
+"saw, not clicked",27,26,3,0.1154
+no promo,28,27,0,0.0
+"saw, not clicked",28,18,0,0.0
+no promo,29,22,0,0.0
+"saw, not clicked",29,20,1,0.05
+clicked promo,30,2,0,0.0
+no promo,30,18,0,0.0
+"saw, not clicked",30,17,1,0.0588
+clicked promo,31,1,0,0.0
+no promo,31,20,1,0.05
+"saw, not clicked",31,18,1,0.0556
+clicked promo,32,1,0,0.0
+no promo,32,12,0,0.0
+"saw, not clicked",32,17,1,0.0588
+no promo,33,14,1,0.0714
+"saw, not clicked",33,18,0,0.0
+no promo,34,19,0,0.0
+"saw, not clicked",34,14,3,0.2143
+no promo,35,10,0,0.0
+"saw, not clicked",35,13,1,0.0769
+no promo,36,15,0,0.0
+"saw, not clicked",36,10,1,0.1
+no promo,37,13,0,0.0
+"saw, not clicked",37,10,0,0.0
+no promo,38,11,0,0.0
+"saw, not clicked",38,8,0,0.0
+no promo,39,10,1,0.1
+"saw, not clicked",39,10,1,0.1
+no promo,40,7,0,0.0
+"saw, not clicked",40,7,0,0.0
+no promo,41,3,0,0.0
+"saw, not clicked",41,7,0,0.0
+no promo,42,7,0,0.0
+"saw, not clicked",42,3,0,0.0
+no promo,43,4,0,0.0
+"saw, not clicked",43,5,0,0.0
+no promo,44,6,0,0.0
+"saw, not clicked",44,2,0,0.0
+no promo,45,2,0,0.0
+"saw, not clicked",45,5,0,0.0
+no promo,46,2,0,0.0
+"saw, not clicked",46,4,1,0.25
+no promo,47,4,0,0.0
+"saw, not clicked",47,3,0,0.0
+no promo,48,1,0,0.0
+"saw, not clicked",48,5,1,0.2
+no promo,49,3,0,0.0
+"saw, not clicked",49,3,0,0.0
+no promo,50,1,0,0.0
+"saw, not clicked",50,2,0,0.0
+no promo,51,1,0,0.0
+"saw, not clicked",51,3,0,0.0
+no promo,52,1,0,0.0
+"saw, not clicked",52,3,0,0.0
+no promo,53,1,0,0.0
+"saw, not clicked",53,4,0,0.0
+no promo,54,2,0,0.0
+"saw, not clicked",54,2,0,0.0
+no promo,55,1,0,0.0
+"saw, not clicked",55,1,0,0.0
+no promo,56,1,0,0.0
+"saw, not clicked",56,1,0,0.0
+"saw, not clicked",57,2,0,0.0
+no promo,58,1,0,0.0
+"saw, not clicked",58,1,0,0.0
+"saw, not clicked",59,2,0,0.0
+"saw, not clicked",60,1,0,0.0
+no promo,62,1,0,0.0
+"saw, not clicked",63,2,0,0.0
+no promo,64,1,0,0.0
+"saw, not clicked",64,1,0,0.0
+no promo,65,1,0,0.0
+"saw, not clicked",65,1,0,0.0
+clicked promo,66,1,0,0.0
+no promo,66,1,0,0.0
+"saw, not clicked",66,1,0,0.0
+no promo,67,1,0,0.0
+"saw, not clicked",67,1,0,0.0
+no promo,68,1,0,0.0
+"saw, not clicked",68,1,0,0.0
+no promo,69,1,0,0.0
+"saw, not clicked",69,1,0,0.0
+no promo,70,2,0,0.0
+"saw, not clicked",71,1,0,0.0
+"saw, not clicked",72,2,0,0.0
+"saw, not clicked",73,2,1,0.5
+no promo,74,2,0,0.0
+no promo,75,1,0,0.0
+no promo,76,1,0,0.0
+no promo,77,1,0,0.0
+"saw, not clicked",79,1,0,0.0
+"saw, not clicked",80,1,0,0.0
+"saw, not clicked",81,1,0,0.0
+no promo,83,1,0,0.0
+"saw, not clicked",83,1,0,0.0
+"saw, not clicked",84,1,0,0.0
+no promo,85,1,0,0.0
+no promo,94,1,0,0.0
+no promo,95,1,0,0.0
+"saw, not clicked",96,1,0,0.0
+clicked promo,99,1,0,0.0
+"saw, not clicked",116,1,0,0.0
+"saw, not clicked",117,1,0,0.0
+"saw, not clicked",118,1,0,0.0
+no promo,119,1,0,0.0
+"saw, not clicked",120,1,0,0.0
+"saw, not clicked",121,1,0,0.0
+no promo,122,1,0,0.0
+"saw, not clicked",123,1,0,0.0
+"saw, not clicked",141,1,0,0.0
+"saw, not clicked",142,1,0,0.0
+"saw, not clicked",143,1,0,0.0
+"saw, not clicked",152,1,0,0.0
+"saw, not clicked",153,1,1,1.0
+"saw, not clicked",154,1,0,0.0

@@ -1,0 +1,102 @@
+country,orders,revenue,aov
+(not set),62,1565.0,25.24
+Japan,145,5752.0,39.67
+United States,4048,160573.0,39.67
+Portugal,35,1371.0,39.17
+Brazil,103,4177.0,40.55
+Colombia,71,2130.0,30.0
+Australia,90,4378.0,48.64
+India,852,34986.0,41.06
+Canada,752,32799.0,43.62
+Chile,18,512.0,28.44
+United Kingdom,286,11458.0,40.06
+Hong Kong,65,1995.0,30.69
+Greece,47,1725.0,36.7
+Peru,44,1377.0,31.3
+Taiwan,149,4238.0,28.44
+Belgium,24,498.0,20.75
+France,199,6650.0,33.42
+Turkey,108,5345.0,49.49
+Ireland,61,2483.0,40.7
+China,158,6623.0,41.92
+Germany,152,5288.0,34.79
+Thailand,53,2562.0,48.34
+Philippines,46,1643.0,35.72
+Singapore,108,3824.0,35.41
+Guatemala,6,152.0,25.33
+Macao,4,140.0,35.0
+Italy,105,4967.0,47.3
+Russia,74,2378.0,32.14
+Spain,204,7681.0,37.65
+Switzerland,37,1038.0,28.05
+Slovakia,12,399.0,33.25
+Pakistan,37,1417.0,38.3
+Indonesia,52,2124.0,40.85
+Netherlands,117,3991.0,34.11
+Vietnam,43,1604.0,37.3
+South Korea,92,3543.0,38.51
+Malaysia,58,3121.0,53.81
+Sweden,41,1256.0,30.63
+Slovenia,18,543.0,30.17
+Poland,90,2989.0,33.21
+Serbia,8,161.0,20.13
+Egypt,17,493.0,29.0
+New Zealand,11,299.0,27.18
+Denmark,28,727.0,25.96
+Mexico,88,3211.0,36.49
+United Arab Emirates,23,692.0,30.09
+Czechia,32,707.0,22.09
+Saudi Arabia,15,618.0,41.2
+Iraq,8,385.0,48.13
+Austria,37,836.0,22.59
+Argentina,19,550.0,28.95
+Norway,3,61.0,20.33
+Bangladesh,15,352.0,23.47
+Bolivia,3,92.0,30.67
+Finland,19,1092.0,57.47
+Georgia,12,143.0,11.92
+Israel,36,1219.0,33.86
+Ukraine,22,1094.0,49.73
+Ecuador,7,252.0,36.0
+Algeria,6,105.0,17.5
+Romania,11,436.0,39.64
+Palestine,4,164.0,41.0
+South Africa,6,77.0,12.83
+Tunisia,7,193.0,27.57
+Luxembourg,2,12.0,6.0
+Lithuania,5,83.0,16.6
+Bulgaria,10,361.0,36.1
+Kazakhstan,4,221.0,55.25
+Sri Lanka,16,400.0,25.0
+Hungary,7,277.0,39.57
+Costa Rica,8,281.0,35.13
+Dominican Republic,10,428.0,42.8
+Cambodia,2,45.0,22.5
+Kenya,6,120.0,20.0
+El Salvador,6,165.0,27.5
+Qatar,2,30.0,15.0
+Latvia,4,58.0,14.5
+Uruguay,13,249.0,19.15
+Malta,7,910.0,130.0
+Paraguay,2,30.0,15.0
+North Macedonia,6,293.0,48.83
+Kuwait,9,383.0,42.56
+Nigeria,13,627.0,48.23
+Albania,2,31.0,15.5
+Puerto Rico,9,329.0,36.56
+Lebanon,3,198.0,66.0
+Kosovo,2,20.0,10.0
+Armenia,2,85.0,42.5
+Cyprus,4,104.0,26.0
+Bahamas,2,24.0,12.0
+Morocco,10,517.0,51.7
+Croatia,4,50.0,12.5
+Mongolia,4,134.0,33.5
+Bosnia & Herzegovina,2,49.0,24.5
+Venezuela,2,11.0,5.5
+Honduras,2,14.0,7.0
+Belarus,2,80.0,40.0
+Bahrain,1,206.0,206.0
+Iceland,1,0.0,0.0
+Panama,2,44.0,22.0
+Jordan,4,42.0,10.5

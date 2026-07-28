@@ -1,0 +1,901 @@
+event_count,promo_engagement,sessions,purchasers,conv_rate
+1,no promo,560,0,0.0
+1,"saw, not clicked",5,0,0.0
+2,no promo,29768,1,0.0
+2,"saw, not clicked",610,0,0.0
+3,clicked promo,2,0,0.0
+3,no promo,32591,0,0.0
+3,"saw, not clicked",2766,0,0.0
+4,clicked promo,20,0,0.0
+4,no promo,52609,1,0.0
+4,"saw, not clicked",10432,0,0.0
+5,clicked promo,18,0,0.0
+5,no promo,54368,0,0.0
+5,"saw, not clicked",15040,0,0.0
+6,clicked promo,70,0,0.0
+6,no promo,21293,0,0.0
+6,"saw, not clicked",11888,0,0.0
+7,clicked promo,186,0,0.0
+7,no promo,7314,0,0.0
+7,"saw, not clicked",8199,0,0.0
+8,clicked promo,344,0,0.0
+8,no promo,6376,0,0.0
+8,"saw, not clicked",6209,0,0.0
+9,clicked promo,432,0,0.0
+9,no promo,4603,0,0.0
+9,"saw, not clicked",5121,0,0.0
+10,clicked promo,424,0,0.0
+10,no promo,3134,0,0.0
+10,"saw, not clicked",4946,0,0.0
+11,clicked promo,480,0,0.0
+11,no promo,2569,0,0.0
+11,"saw, not clicked",4723,0,0.0
+12,clicked promo,468,0,0.0
+12,no promo,1897,1,0.0005
+12,"saw, not clicked",3481,0,0.0
+13,clicked promo,392,0,0.0
+13,no promo,1607,0,0.0
+13,"saw, not clicked",3029,0,0.0
+14,clicked promo,357,0,0.0
+14,no promo,1303,0,0.0
+14,"saw, not clicked",2692,0,0.0
+15,clicked promo,296,0,0.0
+15,no promo,1137,0,0.0
+15,"saw, not clicked",2413,0,0.0
+16,clicked promo,295,0,0.0
+16,no promo,980,0,0.0
+16,"saw, not clicked",2161,0,0.0
+17,clicked promo,268,0,0.0
+17,no promo,842,0,0.0
+17,"saw, not clicked",2109,0,0.0
+18,clicked promo,251,0,0.0
+18,no promo,674,0,0.0
+18,"saw, not clicked",1910,0,0.0
+19,clicked promo,221,0,0.0
+19,no promo,595,1,0.0017
+19,"saw, not clicked",1633,0,0.0
+20,clicked promo,206,0,0.0
+20,no promo,517,2,0.0039
+20,"saw, not clicked",1441,0,0.0
+21,clicked promo,193,0,0.0
+21,no promo,517,5,0.0097
+21,"saw, not clicked",1372,0,0.0
+22,clicked promo,177,0,0.0
+22,no promo,437,5,0.0114
+22,"saw, not clicked",1266,1,0.0008
+23,clicked promo,170,0,0.0
+23,no promo,352,2,0.0057
+23,"saw, not clicked",1245,1,0.0008
+24,clicked promo,138,0,0.0
+24,no promo,343,2,0.0058
+24,"saw, not clicked",1221,2,0.0016
+25,clicked promo,127,0,0.0
+25,no promo,330,5,0.0152
+25,"saw, not clicked",1094,7,0.0064
+26,clicked promo,124,0,0.0
+26,no promo,287,5,0.0174
+26,"saw, not clicked",1067,5,0.0047
+27,clicked promo,103,0,0.0
+27,no promo,290,11,0.0379
+27,"saw, not clicked",1057,5,0.0047
+28,clicked promo,117,1,0.0085
+28,no promo,249,4,0.0161
+28,"saw, not clicked",786,7,0.0089
+29,clicked promo,110,0,0.0
+29,no promo,219,15,0.0685
+29,"saw, not clicked",693,15,0.0216
+30,clicked promo,82,1,0.0122
+30,no promo,205,6,0.0293
+30,"saw, not clicked",668,18,0.0269
+31,clicked promo,79,0,0.0
+31,no promo,188,11,0.0585
+31,"saw, not clicked",665,12,0.018
+32,clicked promo,87,0,0.0
+32,no promo,176,13,0.0739
+32,"saw, not clicked",633,9,0.0142
+33,clicked promo,98,1,0.0102
+33,no promo,192,12,0.0625
+33,"saw, not clicked",620,19,0.0306
+34,clicked promo,75,3,0.04
+34,no promo,169,7,0.0414
+34,"saw, not clicked",535,17,0.0318
+35,clicked promo,56,0,0.0
+35,no promo,138,6,0.0435
+35,"saw, not clicked",535,23,0.043
+36,clicked promo,77,0,0.0
+36,no promo,131,7,0.0534
+36,"saw, not clicked",538,15,0.0279
+37,clicked promo,68,1,0.0147
+37,no promo,132,12,0.0909
+37,"saw, not clicked",456,25,0.0548
+38,clicked promo,70,1,0.0143
+38,no promo,123,10,0.0813
+38,"saw, not clicked",447,25,0.0559
+39,clicked promo,66,0,0.0
+39,no promo,120,10,0.0833
+39,"saw, not clicked",404,33,0.0817
+40,clicked promo,62,1,0.0161
+40,no promo,94,8,0.0851
+40,"saw, not clicked",375,37,0.0987
+41,clicked promo,61,2,0.0328
+41,no promo,82,5,0.061
+41,"saw, not clicked",370,34,0.0919
+42,clicked promo,40,1,0.025
+42,no promo,89,14,0.1573
+42,"saw, not clicked",344,28,0.0814
+43,clicked promo,30,3,0.1
+43,no promo,81,4,0.0494
+43,"saw, not clicked",329,28,0.0851
+44,clicked promo,41,2,0.0488
+44,no promo,67,9,0.1343
+44,"saw, not clicked",303,37,0.1221
+45,clicked promo,36,2,0.0556
+45,no promo,78,9,0.1154
+45,"saw, not clicked",287,31,0.108
+46,clicked promo,50,3,0.06
+46,no promo,66,11,0.1667
+46,"saw, not clicked",304,40,0.1316
+47,clicked promo,48,4,0.0833
+47,no promo,75,8,0.1067
+47,"saw, not clicked",284,42,0.1479
+48,clicked promo,30,2,0.0667
+48,no promo,60,5,0.0833
+48,"saw, not clicked",286,33,0.1154
+49,clicked promo,42,1,0.0238
+49,no promo,66,8,0.1212
+49,"saw, not clicked",261,46,0.1762
+50,clicked promo,36,3,0.0833
+50,no promo,58,9,0.1552
+50,"saw, not clicked",258,35,0.1357
+51,clicked promo,21,1,0.0476
+51,no promo,45,6,0.1333
+51,"saw, not clicked",246,50,0.2033
+52,clicked promo,49,3,0.0612
+52,no promo,57,7,0.1228
+52,"saw, not clicked",236,32,0.1356
+53,clicked promo,31,4,0.129
+53,no promo,58,3,0.0517
+53,"saw, not clicked",228,42,0.1842
+54,clicked promo,30,1,0.0333
+54,no promo,54,3,0.0556
+54,"saw, not clicked",217,39,0.1797
+55,clicked promo,23,1,0.0435
+55,no promo,39,7,0.1795
+55,"saw, not clicked",224,45,0.2009
+56,clicked promo,20,1,0.05
+56,no promo,32,4,0.125
+56,"saw, not clicked",204,32,0.1569
+57,clicked promo,24,1,0.0417
+57,no promo,33,8,0.2424
+57,"saw, not clicked",195,32,0.1641
+58,clicked promo,30,5,0.1667
+58,no promo,30,5,0.1667
+58,"saw, not clicked",191,35,0.1832
+59,clicked promo,10,1,0.1
+59,no promo,34,9,0.2647
+59,"saw, not clicked",174,33,0.1897
+60,clicked promo,20,1,0.05
+60,no promo,36,7,0.1944
+60,"saw, not clicked",181,40,0.221
+61,clicked promo,30,2,0.0667
+61,no promo,29,6,0.2069
+61,"saw, not clicked",178,41,0.2303
+62,clicked promo,26,2,0.0769
+62,no promo,39,3,0.0769
+62,"saw, not clicked",177,52,0.2938
+63,clicked promo,16,3,0.1875
+63,no promo,34,4,0.1176
+63,"saw, not clicked",143,35,0.2448
+64,clicked promo,15,1,0.0667
+64,no promo,31,4,0.129
+64,"saw, not clicked",140,38,0.2714
+65,clicked promo,17,2,0.1176
+65,no promo,30,3,0.1
+65,"saw, not clicked",161,36,0.2236
+66,clicked promo,24,0,0.0
+66,no promo,25,5,0.2
+66,"saw, not clicked",148,45,0.3041
+67,clicked promo,22,2,0.0909
+67,no promo,25,6,0.24
+67,"saw, not clicked",153,38,0.2484
+68,clicked promo,25,2,0.08
+68,no promo,28,11,0.3929
+68,"saw, not clicked",159,42,0.2642
+69,clicked promo,19,3,0.1579
+69,no promo,34,6,0.1765
+69,"saw, not clicked",151,41,0.2715
+70,clicked promo,24,6,0.25
+70,no promo,29,8,0.2759
+70,"saw, not clicked",134,42,0.3134
+71,clicked promo,18,1,0.0556
+71,no promo,22,8,0.3636
+71,"saw, not clicked",144,36,0.25
+72,clicked promo,17,0,0.0
+72,no promo,24,5,0.2083
+72,"saw, not clicked",109,29,0.2661
+73,clicked promo,13,1,0.0769
+73,no promo,18,2,0.1111
+73,"saw, not clicked",111,36,0.3243
+74,clicked promo,18,2,0.1111
+74,no promo,22,5,0.2273
+74,"saw, not clicked",101,25,0.2475
+75,clicked promo,20,1,0.05
+75,no promo,17,6,0.3529
+75,"saw, not clicked",109,35,0.3211
+76,clicked promo,19,5,0.2632
+76,no promo,25,6,0.24
+76,"saw, not clicked",109,35,0.3211
+77,clicked promo,22,4,0.1818
+77,no promo,16,6,0.375
+77,"saw, not clicked",106,37,0.3491
+78,clicked promo,15,4,0.2667
+78,no promo,18,2,0.1111
+78,"saw, not clicked",114,45,0.3947
+79,clicked promo,14,5,0.3571
+79,no promo,22,6,0.2727
+79,"saw, not clicked",92,35,0.3804
+80,clicked promo,9,1,0.1111
+80,no promo,13,2,0.1538
+80,"saw, not clicked",80,29,0.3625
+81,clicked promo,15,4,0.2667
+81,no promo,13,3,0.2308
+81,"saw, not clicked",106,39,0.3679
+82,clicked promo,15,6,0.4
+82,no promo,14,7,0.5
+82,"saw, not clicked",86,30,0.3488
+83,clicked promo,16,3,0.1875
+83,no promo,12,4,0.3333
+83,"saw, not clicked",94,36,0.383
+84,clicked promo,7,2,0.2857
+84,no promo,14,3,0.2143
+84,"saw, not clicked",106,33,0.3113
+85,clicked promo,6,0,0.0
+85,no promo,6,1,0.1667
+85,"saw, not clicked",84,32,0.381
+86,clicked promo,13,2,0.1538
+86,no promo,21,5,0.2381
+86,"saw, not clicked",81,27,0.3333
+87,clicked promo,13,3,0.2308
+87,no promo,11,3,0.2727
+87,"saw, not clicked",81,25,0.3086
+88,clicked promo,14,2,0.1429
+88,no promo,13,2,0.1538
+88,"saw, not clicked",70,27,0.3857
+89,clicked promo,9,1,0.1111
+89,no promo,13,4,0.3077
+89,"saw, not clicked",89,23,0.2584
+90,clicked promo,11,3,0.2727
+90,no promo,11,6,0.5455
+90,"saw, not clicked",72,38,0.5278
+91,clicked promo,10,1,0.1
+91,no promo,18,6,0.3333
+91,"saw, not clicked",58,17,0.2931
+92,clicked promo,4,1,0.25
+92,no promo,19,3,0.1579
+92,"saw, not clicked",74,30,0.4054
+93,clicked promo,6,1,0.1667
+93,no promo,8,1,0.125
+93,"saw, not clicked",74,27,0.3649
+94,clicked promo,8,1,0.125
+94,no promo,21,8,0.381
+94,"saw, not clicked",67,20,0.2985
+95,clicked promo,5,2,0.4
+95,no promo,12,2,0.1667
+95,"saw, not clicked",59,23,0.3898
+96,clicked promo,7,1,0.1429
+96,no promo,9,3,0.3333
+96,"saw, not clicked",68,26,0.3824
+97,clicked promo,10,3,0.3
+97,no promo,4,2,0.5
+97,"saw, not clicked",67,23,0.3433
+98,clicked promo,8,0,0.0
+98,no promo,8,2,0.25
+98,"saw, not clicked",59,22,0.3729
+99,clicked promo,9,2,0.2222
+99,no promo,3,1,0.3333
+99,"saw, not clicked",61,22,0.3607
+100,clicked promo,13,5,0.3846
+100,no promo,9,1,0.1111
+100,"saw, not clicked",62,26,0.4194
+101,clicked promo,6,2,0.3333
+101,no promo,9,1,0.1111
+101,"saw, not clicked",61,26,0.4262
+102,clicked promo,11,2,0.1818
+102,no promo,8,1,0.125
+102,"saw, not clicked",58,21,0.3621
+103,clicked promo,3,1,0.3333
+103,no promo,10,5,0.5
+103,"saw, not clicked",59,28,0.4746
+104,clicked promo,7,1,0.1429
+104,no promo,8,2,0.25
+104,"saw, not clicked",60,24,0.4
+105,clicked promo,11,2,0.1818
+105,no promo,11,3,0.2727
+105,"saw, not clicked",65,28,0.4308
+106,clicked promo,4,0,0.0
+106,no promo,5,2,0.4
+106,"saw, not clicked",48,19,0.3958
+107,clicked promo,8,1,0.125
+107,no promo,6,1,0.1667
+107,"saw, not clicked",45,25,0.5556
+108,clicked promo,10,2,0.2
+108,no promo,4,0,0.0
+108,"saw, not clicked",43,18,0.4186
+109,clicked promo,8,1,0.125
+109,no promo,7,2,0.2857
+109,"saw, not clicked",56,24,0.4286
+110,clicked promo,4,1,0.25
+110,no promo,5,0,0.0
+110,"saw, not clicked",49,18,0.3673
+111,clicked promo,8,2,0.25
+111,no promo,4,0,0.0
+111,"saw, not clicked",35,15,0.4286
+112,clicked promo,5,1,0.2
+112,no promo,9,2,0.2222
+112,"saw, not clicked",38,17,0.4474
+113,clicked promo,5,2,0.4
+113,no promo,10,4,0.4
+113,"saw, not clicked",68,26,0.3824
+114,clicked promo,5,0,0.0
+114,no promo,5,1,0.2
+114,"saw, not clicked",52,29,0.5577
+115,clicked promo,9,3,0.3333
+115,no promo,5,1,0.2
+115,"saw, not clicked",35,19,0.5429
+116,clicked promo,5,3,0.6
+116,no promo,4,1,0.25
+116,"saw, not clicked",42,18,0.4286
+117,clicked promo,3,2,0.6667
+117,no promo,3,3,1.0
+117,"saw, not clicked",45,19,0.4222
+118,clicked promo,6,2,0.3333
+118,no promo,4,1,0.25
+118,"saw, not clicked",32,15,0.4688
+119,clicked promo,1,1,1.0
+119,no promo,8,5,0.625
+119,"saw, not clicked",49,21,0.4286
+120,clicked promo,5,2,0.4
+120,no promo,4,3,0.75
+120,"saw, not clicked",35,17,0.4857
+121,clicked promo,5,0,0.0
+121,no promo,3,1,0.3333
+121,"saw, not clicked",33,13,0.3939
+122,clicked promo,5,2,0.4
+122,no promo,4,2,0.5
+122,"saw, not clicked",23,7,0.3043
+123,clicked promo,5,2,0.4
+123,no promo,7,3,0.4286
+123,"saw, not clicked",37,11,0.2973
+124,clicked promo,4,0,0.0
+124,no promo,4,2,0.5
+124,"saw, not clicked",43,22,0.5116
+125,clicked promo,7,0,0.0
+125,no promo,4,2,0.5
+125,"saw, not clicked",21,12,0.5714
+126,clicked promo,5,1,0.2
+126,no promo,7,3,0.4286
+126,"saw, not clicked",36,16,0.4444
+127,clicked promo,5,1,0.2
+127,no promo,2,1,0.5
+127,"saw, not clicked",39,14,0.359
+128,clicked promo,3,1,0.3333
+128,no promo,5,2,0.4
+128,"saw, not clicked",40,18,0.45
+129,clicked promo,4,1,0.25
+129,no promo,1,1,1.0
+129,"saw, not clicked",34,15,0.4412
+130,clicked promo,8,3,0.375
+130,no promo,5,1,0.2
+130,"saw, not clicked",28,14,0.5
+131,clicked promo,5,2,0.4
+131,no promo,2,1,0.5
+131,"saw, not clicked",29,13,0.4483
+132,clicked promo,2,1,0.5
+132,no promo,3,2,0.6667
+132,"saw, not clicked",32,11,0.3438
+133,clicked promo,1,0,0.0
+133,no promo,6,2,0.3333
+133,"saw, not clicked",36,14,0.3889
+134,clicked promo,5,1,0.2
+134,no promo,5,0,0.0
+134,"saw, not clicked",25,15,0.6
+135,clicked promo,2,0,0.0
+135,no promo,4,1,0.25
+135,"saw, not clicked",21,7,0.3333
+136,clicked promo,6,2,0.3333
+136,no promo,4,0,0.0
+136,"saw, not clicked",24,12,0.5
+137,clicked promo,7,3,0.4286
+137,no promo,2,0,0.0
+137,"saw, not clicked",31,14,0.4516
+138,clicked promo,4,2,0.5
+138,no promo,2,1,0.5
+138,"saw, not clicked",28,15,0.5357
+139,clicked promo,10,3,0.3
+139,no promo,6,3,0.5
+139,"saw, not clicked",30,18,0.6
+140,clicked promo,5,2,0.4
+140,no promo,5,0,0.0
+140,"saw, not clicked",26,13,0.5
+141,clicked promo,5,3,0.6
+141,no promo,4,2,0.5
+141,"saw, not clicked",22,15,0.6818
+142,clicked promo,6,2,0.3333
+142,no promo,1,1,1.0
+142,"saw, not clicked",30,12,0.4
+143,clicked promo,5,1,0.2
+143,no promo,2,1,0.5
+143,"saw, not clicked",28,14,0.5
+144,clicked promo,6,2,0.3333
+144,no promo,2,1,0.5
+144,"saw, not clicked",30,16,0.5333
+145,clicked promo,1,1,1.0
+145,no promo,3,2,0.6667
+145,"saw, not clicked",20,8,0.4
+146,clicked promo,2,1,0.5
+146,no promo,2,2,1.0
+146,"saw, not clicked",18,9,0.5
+147,clicked promo,3,2,0.6667
+147,no promo,3,1,0.3333
+147,"saw, not clicked",26,15,0.5769
+148,clicked promo,2,1,0.5
+148,no promo,2,1,0.5
+148,"saw, not clicked",23,10,0.4348
+149,clicked promo,2,1,0.5
+149,no promo,4,2,0.5
+149,"saw, not clicked",26,11,0.4231
+150,clicked promo,4,1,0.25
+150,no promo,4,2,0.5
+150,"saw, not clicked",27,14,0.5185
+151,clicked promo,1,1,1.0
+151,no promo,1,1,1.0
+151,"saw, not clicked",21,15,0.7143
+152,clicked promo,1,0,0.0
+152,no promo,2,1,0.5
+152,"saw, not clicked",25,14,0.56
+153,clicked promo,1,1,1.0
+153,no promo,1,0,0.0
+153,"saw, not clicked",26,12,0.4615
+154,clicked promo,2,2,1.0
+154,no promo,4,2,0.5
+154,"saw, not clicked",18,11,0.6111
+155,clicked promo,3,2,0.6667
+155,no promo,2,1,0.5
+155,"saw, not clicked",22,6,0.2727
+156,clicked promo,1,0,0.0
+156,no promo,1,0,0.0
+156,"saw, not clicked",26,16,0.6154
+157,clicked promo,3,0,0.0
+157,no promo,2,1,0.5
+157,"saw, not clicked",18,12,0.6667
+158,clicked promo,3,2,0.6667
+158,no promo,2,1,0.5
+158,"saw, not clicked",11,7,0.6364
+159,clicked promo,4,2,0.5
+159,no promo,2,2,1.0
+159,"saw, not clicked",13,7,0.5385
+160,clicked promo,3,1,0.3333
+160,no promo,1,1,1.0
+160,"saw, not clicked",14,12,0.8571
+161,clicked promo,1,0,0.0
+161,no promo,2,0,0.0
+161,"saw, not clicked",16,9,0.5625
+162,clicked promo,3,1,0.3333
+162,no promo,2,1,0.5
+162,"saw, not clicked",23,12,0.5217
+163,clicked promo,3,2,0.6667
+163,no promo,1,0,0.0
+163,"saw, not clicked",25,15,0.6
+164,clicked promo,3,1,0.3333
+164,no promo,2,1,0.5
+164,"saw, not clicked",17,10,0.5882
+165,clicked promo,7,4,0.5714
+165,no promo,2,0,0.0
+165,"saw, not clicked",13,8,0.6154
+166,clicked promo,3,1,0.3333
+166,no promo,1,1,1.0
+166,"saw, not clicked",13,6,0.4615
+167,clicked promo,4,2,0.5
+167,"saw, not clicked",17,8,0.4706
+168,clicked promo,1,0,0.0
+168,no promo,1,1,1.0
+168,"saw, not clicked",14,6,0.4286
+169,clicked promo,1,0,0.0
+169,"saw, not clicked",18,7,0.3889
+170,clicked promo,1,1,1.0
+170,no promo,2,1,0.5
+170,"saw, not clicked",10,7,0.7
+171,clicked promo,3,3,1.0
+171,no promo,2,1,0.5
+171,"saw, not clicked",17,7,0.4118
+172,no promo,1,0,0.0
+172,"saw, not clicked",16,11,0.6875
+173,clicked promo,2,0,0.0
+173,"saw, not clicked",18,9,0.5
+174,clicked promo,1,1,1.0
+174,no promo,2,1,0.5
+174,"saw, not clicked",17,15,0.8824
+175,no promo,2,1,0.5
+175,"saw, not clicked",10,4,0.4
+176,clicked promo,1,0,0.0
+176,no promo,1,0,0.0
+176,"saw, not clicked",10,6,0.6
+177,clicked promo,2,0,0.0
+177,no promo,1,0,0.0
+177,"saw, not clicked",13,5,0.3846
+178,clicked promo,2,1,0.5
+178,"saw, not clicked",16,8,0.5
+179,clicked promo,1,0,0.0
+179,no promo,2,1,0.5
+179,"saw, not clicked",10,5,0.5
+180,clicked promo,1,1,1.0
+180,no promo,1,1,1.0
+180,"saw, not clicked",16,7,0.4375
+181,clicked promo,5,4,0.8
+181,no promo,1,0,0.0
+181,"saw, not clicked",4,3,0.75
+182,no promo,1,1,1.0
+182,"saw, not clicked",12,6,0.5
+183,clicked promo,2,2,1.0
+183,no promo,2,2,1.0
+183,"saw, not clicked",11,6,0.5455
+184,no promo,4,2,0.5
+184,"saw, not clicked",10,7,0.7
+185,clicked promo,1,0,0.0
+185,no promo,2,0,0.0
+185,"saw, not clicked",8,7,0.875
+186,clicked promo,1,0,0.0
+186,no promo,1,0,0.0
+186,"saw, not clicked",9,7,0.7778
+187,clicked promo,1,0,0.0
+187,no promo,1,1,1.0
+187,"saw, not clicked",11,6,0.5455
+188,clicked promo,1,1,1.0
+188,no promo,1,1,1.0
+188,"saw, not clicked",5,5,1.0
+189,clicked promo,2,0,0.0
+189,no promo,1,1,1.0
+189,"saw, not clicked",12,6,0.5
+190,"saw, not clicked",6,3,0.5
+191,clicked promo,2,0,0.0
+191,"saw, not clicked",13,9,0.6923
+192,clicked promo,1,1,1.0
+192,no promo,1,1,1.0
+192,"saw, not clicked",8,4,0.5
+193,"saw, not clicked",5,4,0.8
+194,clicked promo,2,1,0.5
+194,no promo,3,2,0.6667
+194,"saw, not clicked",6,3,0.5
+195,no promo,3,2,0.6667
+195,"saw, not clicked",6,3,0.5
+196,"saw, not clicked",14,7,0.5
+197,clicked promo,1,1,1.0
+197,"saw, not clicked",8,5,0.625
+198,clicked promo,2,1,0.5
+198,"saw, not clicked",7,3,0.4286
+199,clicked promo,1,0,0.0
+199,"saw, not clicked",14,7,0.5
+200,"saw, not clicked",12,6,0.5
+201,clicked promo,5,3,0.6
+201,no promo,1,1,1.0
+201,"saw, not clicked",4,3,0.75
+202,clicked promo,1,1,1.0
+202,no promo,2,2,1.0
+202,"saw, not clicked",9,3,0.3333
+203,clicked promo,1,0,0.0
+203,no promo,2,0,0.0
+203,"saw, not clicked",6,4,0.6667
+204,clicked promo,1,1,1.0
+204,"saw, not clicked",8,1,0.125
+205,clicked promo,2,2,1.0
+205,"saw, not clicked",7,5,0.7143
+206,clicked promo,2,1,0.5
+206,no promo,1,1,1.0
+206,"saw, not clicked",6,1,0.1667
+207,clicked promo,3,2,0.6667
+207,no promo,1,0,0.0
+207,"saw, not clicked",8,2,0.25
+208,clicked promo,2,2,1.0
+208,"saw, not clicked",6,4,0.6667
+209,clicked promo,3,2,0.6667
+209,no promo,2,1,0.5
+209,"saw, not clicked",3,0,0.0
+210,no promo,1,1,1.0
+210,"saw, not clicked",5,2,0.4
+211,no promo,1,1,1.0
+211,"saw, not clicked",9,6,0.6667
+212,clicked promo,1,0,0.0
+212,no promo,4,2,0.5
+212,"saw, not clicked",13,9,0.6923
+213,clicked promo,1,0,0.0
+213,"saw, not clicked",7,4,0.5714
+214,clicked promo,1,1,1.0
+214,no promo,1,0,0.0
+214,"saw, not clicked",8,5,0.625
+215,clicked promo,1,1,1.0
+215,"saw, not clicked",2,1,0.5
+216,clicked promo,2,2,1.0
+216,"saw, not clicked",9,5,0.5556
+217,clicked promo,1,1,1.0
+217,no promo,1,0,0.0
+217,"saw, not clicked",1,0,0.0
+218,clicked promo,1,1,1.0
+218,"saw, not clicked",4,2,0.5
+219,"saw, not clicked",6,1,0.1667
+220,clicked promo,1,1,1.0
+220,"saw, not clicked",10,7,0.7
+221,"saw, not clicked",5,4,0.8
+222,clicked promo,3,1,0.3333
+222,"saw, not clicked",8,5,0.625
+223,no promo,2,1,0.5
+223,"saw, not clicked",9,5,0.5556
+224,clicked promo,2,2,1.0
+224,no promo,1,1,1.0
+224,"saw, not clicked",3,1,0.3333
+225,"saw, not clicked",4,2,0.5
+226,"saw, not clicked",4,3,0.75
+227,clicked promo,2,1,0.5
+227,"saw, not clicked",5,2,0.4
+228,clicked promo,1,0,0.0
+228,"saw, not clicked",8,6,0.75
+229,clicked promo,1,0,0.0
+229,no promo,1,1,1.0
+229,"saw, not clicked",1,1,1.0
+230,clicked promo,1,0,0.0
+230,no promo,1,0,0.0
+230,"saw, not clicked",6,3,0.5
+231,clicked promo,1,0,0.0
+231,"saw, not clicked",5,2,0.4
+232,"saw, not clicked",5,2,0.4
+233,"saw, not clicked",9,6,0.6667
+234,clicked promo,4,1,0.25
+234,"saw, not clicked",13,10,0.7692
+235,clicked promo,1,0,0.0
+235,"saw, not clicked",11,8,0.7273
+236,clicked promo,1,1,1.0
+236,"saw, not clicked",5,2,0.4
+237,no promo,1,1,1.0
+237,"saw, not clicked",6,3,0.5
+238,clicked promo,1,1,1.0
+238,no promo,1,1,1.0
+238,"saw, not clicked",3,2,0.6667
+239,clicked promo,1,1,1.0
+239,"saw, not clicked",9,6,0.6667
+240,clicked promo,1,0,0.0
+240,"saw, not clicked",2,2,1.0
+241,clicked promo,1,1,1.0
+241,"saw, not clicked",7,4,0.5714
+242,"saw, not clicked",7,3,0.4286
+243,clicked promo,1,0,0.0
+243,"saw, not clicked",13,9,0.6923
+244,no promo,2,0,0.0
+244,"saw, not clicked",2,2,1.0
+245,"saw, not clicked",4,1,0.25
+246,"saw, not clicked",6,3,0.5
+247,clicked promo,1,1,1.0
+247,"saw, not clicked",12,8,0.6667
+248,"saw, not clicked",6,5,0.8333
+249,no promo,1,1,1.0
+249,"saw, not clicked",7,3,0.4286
+250,clicked promo,2,0,0.0
+250,"saw, not clicked",5,2,0.4
+251,"saw, not clicked",5,4,0.8
+252,clicked promo,2,0,0.0
+252,"saw, not clicked",7,1,0.1429
+253,"saw, not clicked",6,5,0.8333
+254,"saw, not clicked",4,4,1.0
+255,"saw, not clicked",7,4,0.5714
+256,no promo,1,1,1.0
+256,"saw, not clicked",1,1,1.0
+257,"saw, not clicked",4,4,1.0
+258,clicked promo,1,0,0.0
+258,no promo,2,1,0.5
+258,"saw, not clicked",3,3,1.0
+259,"saw, not clicked",5,2,0.4
+260,clicked promo,1,1,1.0
+260,"saw, not clicked",1,0,0.0
+261,"saw, not clicked",5,2,0.4
+262,"saw, not clicked",7,4,0.5714
+263,clicked promo,1,0,0.0
+263,"saw, not clicked",2,1,0.5
+264,clicked promo,2,1,0.5
+264,"saw, not clicked",6,2,0.3333
+265,clicked promo,1,1,1.0
+265,"saw, not clicked",6,5,0.8333
+266,"saw, not clicked",1,1,1.0
+267,"saw, not clicked",4,2,0.5
+268,no promo,2,1,0.5
+268,"saw, not clicked",7,6,0.8571
+269,clicked promo,1,0,0.0
+269,no promo,1,0,0.0
+269,"saw, not clicked",2,2,1.0
+270,no promo,1,0,0.0
+270,"saw, not clicked",3,3,1.0
+271,clicked promo,2,1,0.5
+271,no promo,1,1,1.0
+271,"saw, not clicked",4,2,0.5
+272,no promo,1,0,0.0
+272,"saw, not clicked",3,0,0.0
+273,"saw, not clicked",1,1,1.0
+274,"saw, not clicked",3,3,1.0
+275,clicked promo,1,1,1.0
+275,"saw, not clicked",3,1,0.3333
+276,"saw, not clicked",5,5,1.0
+277,clicked promo,2,1,0.5
+277,"saw, not clicked",1,1,1.0
+278,clicked promo,1,1,1.0
+278,"saw, not clicked",4,2,0.5
+279,clicked promo,1,0,0.0
+279,"saw, not clicked",2,2,1.0
+280,clicked promo,2,1,0.5
+280,"saw, not clicked",6,5,0.8333
+281,"saw, not clicked",5,4,0.8
+282,clicked promo,1,1,1.0
+282,"saw, not clicked",2,1,0.5
+283,"saw, not clicked",3,1,0.3333
+284,"saw, not clicked",2,1,0.5
+285,"saw, not clicked",1,0,0.0
+286,no promo,1,0,0.0
+286,"saw, not clicked",6,2,0.3333
+287,"saw, not clicked",13,1,0.0769
+288,"saw, not clicked",87,0,0.0
+289,clicked promo,1,1,1.0
+289,no promo,1,1,1.0
+289,"saw, not clicked",169,2,0.0118
+290,clicked promo,1,1,1.0
+290,no promo,1,1,1.0
+290,"saw, not clicked",64,0,0.0
+291,"saw, not clicked",63,4,0.0635
+292,"saw, not clicked",39,2,0.0513
+293,clicked promo,1,1,1.0
+293,"saw, not clicked",25,0,0.0
+294,"saw, not clicked",24,0,0.0
+295,"saw, not clicked",19,1,0.0526
+296,clicked promo,1,1,1.0
+296,"saw, not clicked",17,2,0.1176
+297,"saw, not clicked",28,1,0.0357
+298,"saw, not clicked",38,1,0.0263
+299,"saw, not clicked",53,0,0.0
+300,"saw, not clicked",83,2,0.0241
+301,"saw, not clicked",117,0,0.0
+302,no promo,1,1,1.0
+302,"saw, not clicked",87,5,0.0575
+303,clicked promo,1,0,0.0
+303,"saw, not clicked",95,3,0.0316
+304,"saw, not clicked",47,1,0.0213
+306,no promo,2,1,0.5
+306,"saw, not clicked",2,1,0.5
+307,no promo,1,1,1.0
+307,"saw, not clicked",5,3,0.6
+308,"saw, not clicked",1,1,1.0
+309,"saw, not clicked",1,1,1.0
+310,"saw, not clicked",2,2,1.0
+311,"saw, not clicked",2,1,0.5
+312,"saw, not clicked",3,3,1.0
+313,"saw, not clicked",2,2,1.0
+314,"saw, not clicked",1,1,1.0
+315,"saw, not clicked",1,1,1.0
+317,clicked promo,1,0,0.0
+317,"saw, not clicked",3,1,0.3333
+318,"saw, not clicked",1,1,1.0
+319,"saw, not clicked",1,0,0.0
+320,"saw, not clicked",1,1,1.0
+321,"saw, not clicked",3,0,0.0
+322,"saw, not clicked",2,2,1.0
+323,clicked promo,1,0,0.0
+323,no promo,1,0,0.0
+323,"saw, not clicked",3,1,0.3333
+324,"saw, not clicked",3,0,0.0
+325,no promo,1,1,1.0
+325,"saw, not clicked",1,1,1.0
+326,"saw, not clicked",2,2,1.0
+327,"saw, not clicked",1,1,1.0
+328,no promo,1,1,1.0
+328,"saw, not clicked",3,1,0.3333
+329,clicked promo,1,0,0.0
+329,"saw, not clicked",1,0,0.0
+330,"saw, not clicked",1,1,1.0
+331,clicked promo,1,1,1.0
+331,"saw, not clicked",4,2,0.5
+332,"saw, not clicked",1,1,1.0
+333,"saw, not clicked",1,0,0.0
+335,"saw, not clicked",3,1,0.3333
+336,"saw, not clicked",3,3,1.0
+338,"saw, not clicked",1,1,1.0
+339,no promo,1,1,1.0
+339,"saw, not clicked",2,2,1.0
+340,"saw, not clicked",1,0,0.0
+341,clicked promo,1,0,0.0
+341,"saw, not clicked",1,1,1.0
+342,"saw, not clicked",1,1,1.0
+343,clicked promo,1,1,1.0
+343,"saw, not clicked",1,1,1.0
+344,clicked promo,1,1,1.0
+344,"saw, not clicked",1,1,1.0
+345,"saw, not clicked",1,1,1.0
+346,"saw, not clicked",1,0,0.0
+347,clicked promo,1,1,1.0
+347,no promo,1,1,1.0
+348,"saw, not clicked",3,3,1.0
+349,"saw, not clicked",1,0,0.0
+350,"saw, not clicked",1,1,1.0
+351,"saw, not clicked",2,1,0.5
+352,"saw, not clicked",5,3,0.6
+353,"saw, not clicked",2,1,0.5
+354,"saw, not clicked",1,0,0.0
+355,"saw, not clicked",2,0,0.0
+359,"saw, not clicked",3,2,0.6667
+361,"saw, not clicked",2,2,1.0
+362,"saw, not clicked",4,4,1.0
+364,"saw, not clicked",2,2,1.0
+367,"saw, not clicked",3,1,0.3333
+369,"saw, not clicked",1,1,1.0
+372,"saw, not clicked",2,1,0.5
+375,"saw, not clicked",1,0,0.0
+378,no promo,1,0,0.0
+381,clicked promo,1,0,0.0
+381,"saw, not clicked",2,2,1.0
+382,no promo,1,1,1.0
+382,"saw, not clicked",3,3,1.0
+383,"saw, not clicked",2,1,0.5
+384,no promo,1,1,1.0
+386,no promo,1,0,0.0
+387,"saw, not clicked",1,1,1.0
+388,clicked promo,1,0,0.0
+388,"saw, not clicked",2,2,1.0
+391,"saw, not clicked",2,2,1.0
+394,clicked promo,1,0,0.0
+395,no promo,1,1,1.0
+397,"saw, not clicked",1,0,0.0
+398,no promo,1,0,0.0
+399,"saw, not clicked",2,0,0.0
+401,clicked promo,1,0,0.0
+402,"saw, not clicked",1,0,0.0
+406,"saw, not clicked",1,1,1.0
+407,"saw, not clicked",2,1,0.5
+408,"saw, not clicked",1,1,1.0
+409,clicked promo,1,1,1.0
+412,"saw, not clicked",3,3,1.0
+414,"saw, not clicked",1,1,1.0
+416,"saw, not clicked",2,2,1.0
+419,"saw, not clicked",1,1,1.0
+420,"saw, not clicked",1,1,1.0
+422,"saw, not clicked",1,1,1.0
+425,"saw, not clicked",1,0,0.0
+427,"saw, not clicked",1,1,1.0
+429,"saw, not clicked",1,1,1.0
+430,"saw, not clicked",2,1,0.5
+431,"saw, not clicked",2,1,0.5
+437,"saw, not clicked",2,2,1.0
+438,"saw, not clicked",1,1,1.0
+440,"saw, not clicked",1,0,0.0
+448,"saw, not clicked",1,1,1.0
+453,"saw, not clicked",2,1,0.5
+460,no promo,1,1,1.0
+461,"saw, not clicked",1,0,0.0
+462,"saw, not clicked",1,1,1.0
+465,"saw, not clicked",1,1,1.0
+466,"saw, not clicked",1,1,1.0
+467,"saw, not clicked",1,1,1.0
+471,"saw, not clicked",1,1,1.0
+476,clicked promo,1,1,1.0
+483,clicked promo,1,1,1.0
+492,"saw, not clicked",1,1,1.0
+494,"saw, not clicked",1,0,0.0
+503,"saw, not clicked",1,1,1.0
+508,"saw, not clicked",1,1,1.0
+512,"saw, not clicked",1,1,1.0
+542,"saw, not clicked",1,1,1.0
+555,"saw, not clicked",1,0,0.0
+557,no promo,1,1,1.0
+577,"saw, not clicked",1,0,0.0
+605,"saw, not clicked",1,1,1.0
+654,"saw, not clicked",1,1,1.0
+680,"saw, not clicked",1,0,0.0
+684,"saw, not clicked",1,0,0.0
+726,"saw, not clicked",1,1,1.0
+739,"saw, not clicked",1,0,0.0
+863,"saw, not clicked",1,1,1.0
+914,"saw, not clicked",1,1,1.0
+942,clicked promo,1,1,1.0
+1007,no promo,1,0,0.0

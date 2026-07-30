@@ -42,7 +42,13 @@ Funnel steps are measured at **user** level rather than session level, because t
 
 ## Findings
 
-_To follow._
+[Dashboard 1 - Customer Behaviour Overview](https://public.tableau.com/views/eCommerce_17852733115960/Dashboard1?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+![alt text](<Dashboard 1 (1).png>)
+
+[Dashboard 2 - Promotion Behaviour](https://public.tableau.com/views/eCommerce_17852733115960/Dashboard2?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+![alt text](<Dashboard 2.png>)
 
 ## Notes
 
